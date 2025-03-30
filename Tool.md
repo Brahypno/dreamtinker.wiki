@@ -1,5 +1,4 @@
-# Tool
-## TNTarrow
+# TNTarrow
 * Despite naming as TNTarrow, it's not an explosive arrow. Instead, it applied MELEE damage to any entity within a ball of radius 5, like the player hit the entities with a sword. 
 * * In addition, it still deals damage to the entity hit according to statics of the bow.
 * The arrow could be launched with vanilla or tcon bow, or even bow in other mods if they dont have its own releaseUsing Method.
@@ -9,6 +8,6 @@
 * The damage source would be the player. 
 * * Corner case: When the player is damaged due to the disadvantage of this weapon, a fake player would be generated as a source first. If not able to do so, then the player would be the source again.
 * As you may notice, this weapon is one-time use only, meaning that if you launch it, no chance to regret----it would take effect as soon as hits and no longer available then.
-## MaShuo
+# MaShuo
 * This is a not-so-balanced weapon. It has a long reach, a greater sweep, and five ACEs. I mean, parts. 
 * * Thus, I add weakness as a trade-in. Its also a historical reason. In real life, the MaShuo is designed to be used on a horse, and only the best soldier can use it freely.
