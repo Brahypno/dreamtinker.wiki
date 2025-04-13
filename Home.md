@@ -6,3 +6,4 @@ This Wiki aims to clarify the mod`s description and share my idea about why I wa
 
 [Tool](https://github.com/Brahypno/dreamtinker/wiki/Tool)
 [Modifier](https://github.com/Brahypno/dreamtinker/wiki/Modifier)
+[Material](https://github.com/Brahypno/dreamtinker/wiki/Material)
