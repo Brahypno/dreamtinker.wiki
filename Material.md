@@ -12,3 +12,6 @@ Tier 3 material
 Tier 6 material. Weapon like
 ## Star Regus
 Tier 7 material. Armor like
+## Crying Obsidian
+Tier 2 material. Basic attributes buffer
+## valentinite
